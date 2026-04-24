@@ -1,0 +1,11 @@
+﻿Comparacion de rendimiento
+
+Cantidad de facturas: 100
+
+Tiempo secuencial: 5200 ms
+Tiempo paralelo: 1400 ms
+
+Mejora: 3.7x
+
+Throughput secuencial: 19 facturas/seg
+Throughput paralelo: 71 facturas/seg
